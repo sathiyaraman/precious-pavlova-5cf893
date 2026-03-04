@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Woodcraft Design Studio — Premium Teak Excellence</title>
+  <meta name="description" content="Premium, minimal, handcrafted teak furniture and architectural elements. Live-edge desks, puddle mirrors, oonjal, Chandigarh chair, teak slat backdrops, and staircase steps—crafted in Vijayawada for luxury spaces in Chennai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root { --gold:#D4AF37; }
+    body { font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:#000; color:#fff; }
+    h1,h2,h3,h4 { font-family:'Playfair Display',Georgia,serif; }
+    .gold-text { color:var(--gold); }
+    .glass-nav { background:rgba(0,0,0,.8); backdrop-filter:blur(10px); }
+    @keyframes zoomIn { from { transform: scale(0.94); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    @keyframes zoomOut { from { transform: scale(1); opacity: 1; } to { transform: scale(0.94); opacity: 0; } }
+    .zoom-enter { animation: zoomIn 240ms cubic-bezier(.2,.7,.3,1) forwards; }
+    .zoom-exit  { animation: zoomOut 200ms cubic-bezier(.2,.7,.3,1) forwards; }
+  </style>
+</head>
+<body class="scroll-smooth">
+  <nav class="flex justify-between items-center px-6 md:px-12 py-3 glass-nav sticky top-0 z-50 border-b border-stone-900">
+    <a href="#home" class="block">
+      <img src="assets/images/logo_gold.png" alt="Woodcraft Design Studio" fetchpriority="high" class="h-14 md:h-16 object-contain"/>
+    </a>
+    <div class="hidden md:flex items-center space-x-8 text-[11px] tracking-[0.25em] uppercase text-stone-300">
+      <a href="#collection" class="hover:text-amber-400 transition">Collection</a>
+      <a href="#architectural" class="hover:text-amber-400 transition">Architectural</a>
+      <a href="#journey" class="hover:text-amber-400 transition">Journey</a>
+      <a href="#contact" class="hover:text-amber-400 transition">Consultation</a>
+      <a id="navWA" class="px-4 py-2 rounded bg-amber-600 hover:bg-amber-500 text-black font-semibold" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- HERO 7fr/3fr split with 3 thumbnails + click-to-zoom overlay -->
+  <header id="home" class="relative overflow-hidden bg-black">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-[7fr,3fr] items-stretch min-h-[60vh] md:min-h-[60vh]">
+      <div class="flex items-center px-6 md:px-10 py-12">
+        <div class="max-w-3xl">
+          <p class="uppercase tracking-[0.35em] text-xs mb-4 gold-text">Artisanal Teak from Vijayawada</p>
+          <h1 class="text-4xl md:text-6xl mb-4 leading-tight">Mastering the Craft of <span class="italic">Solid Teak</span></h1>
+          <p class="text-stone-300 text-base md:text-lg mb-6 font-light">Premium, minimal and handcrafted elements designed to transform luxury homes and boutique spaces.</p>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="#collection" class="bg-amber-700 text-black font-semibold px-8 py-3 uppercase text-xs tracking-widest hover:bg-amber-600 transition">Explore Collection</a>
+            <a id="heroWA" class="border border-stone-300 text-white px-8 py-3 uppercase text-xs tracking-widest hover:bg-white hover:text-black transition" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="relative flex items-end justify-end px-4 pb-6 md:px-6 md:pb-8 min-h-[28vh] md:min-h-[60vh] bg-black">
+        <div class="grid grid-cols-1 gap-3">
+          <button data-collage="assets/images/collage1.png" class="collageThumb group relative rounded-lg overflow-hidden shadow-lg ring-1 ring-white/10"><picture>
+  <source srcset="assets/images/collage1.webp" type="image/webp">
+  <img src="assets/images/collage1.png" alt="Collage 1" class="h-20 w-32 md:h-24 md:w-36 object-contain bg-black" loading="lazy" decoding="async">
+</picture><div class="absolute inset-0 bg-gradient-to-tr from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition"></div></button>
+          <button data-collage="assets/images/collage2.png" class="collageThumb group relative rounded-lg overflow-hidden shadow-lg ring-1 ring-white/10"><picture>
+  <source srcset="assets/images/collage2.webp" type="image/webp">
+  <img src="assets/images/collage2.png" alt="Collage 2" class="h-20 w-32 md:h-24 md:w-36 object-contain bg-black" loading="lazy" decoding="async">
+</picture><div class="absolute inset-0 bg-gradient-to-tr from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition"></div></button>
+          <button data-collage="assets/images/collage3.png" class="collageThumb group relative rounded-lg overflow-hidden shadow-lg ring-1 ring-white/10"><picture>
+  <source srcset="assets/images/collage3.webp" type="image/webp">
+  <img src="assets/images/collage3.png" alt="Collage 3" class="h-20 w-32 md:h-24 md:w-36 object-contain bg-black" loading="lazy" decoding="async">
+</picture><div class="absolute inset-0 bg-gradient-to-tr from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition"></div></button>
+        </div>
+      </div>
+    </div>
+    <div id="collageOverlay" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/85">
+      <img id="collageOverlayImg" src="assets/images/collage2.png" alt="Woodcraft collage enlarged" class="max-w-[92vw] max-h-[92vh] object-contain drop-shadow-2xl"/>
+      <span class="absolute top-4 right-4 text-xs text-stone-300 uppercase tracking-[.3em]">Click / Esc to close</span>
+    </div>
+  </header>
+
+  <section id="collection" class="py-20 bg-stone-950 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-14">
+        <h2 class="text-4xl gold-text mb-3 uppercase tracking-tight">Signature Collection</h2>
+        <p class="text-stone-400 max-w-2xl mx-auto">A tightly curated set of high-impact, one-of-a-kind teak pieces—each crafted to be the hero of your room.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_3.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_3.jpg.png" alt="Live-edge floating desk in solid teak" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Live-Edge Floating Desk</h3>
+            <p class="text-stone-400 text-sm mb-3">A single thick teak slab with preserved natural edge and butterfly joints—functional art for premium home offices.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">Hybrid Work Ready</span>
+              <img src="assets/images/qr_floating-desk.png" alt="QR for WhatsApp enquiry: Floating Desk" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_1.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_1.jpg.png" alt="Jeanneret style chair in teak and cane" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Jeanneret Style Chair</h3>
+            <p class="text-stone-400 text-sm mb-3">Mid-century icon with V legs in solid teak and hand-woven cane—a Pinterest-favourite that ships easily.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">Lightweight Luxury</span>
+              <img src="assets/images/qr_chandigarh-chair.png" alt="QR for WhatsApp enquiry: Chandigarh Chair" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_2.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_2.jpg.png" alt="Traditional teak oonjal with brass chains" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Traditional Teak Oonjal</h3>
+            <p class="text-stone-400 text-sm mb-3">A hand-carved swing with premium brass chains and upholstery—Chennai’s favourite living-room statement.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">Heritage Statement</span>
+              <img src="assets/images/qr_oonjal.png" alt="QR for WhatsApp enquiry: Oonjal" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_4.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_4.jpg.png" alt="Modular teak slat TV backdrop" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Modular Teak Slat Backdrop</h3>
+            <p class="text-stone-400 text-sm mb-3">Solid teak tongue-and-groove slats that instantly elevate TV walls and headboards—luxury, minus the mess.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">Plug & Play</span>
+              <img src="assets/images/qr_teak-slat-backdrop.png" alt="QR for WhatsApp enquiry: Teak Slat Backdrop" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_5.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_5.jpg.png" alt="Natural shape puddle mirror with thick teak frame" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Natural Shape “Puddle” Mirror</h3>
+            <p class="text-stone-400 text-sm mb-3">An organic silhouette with a hand-carved teak frame. No two pieces are alike—ever.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">One of One</span>
+              <img src="assets/images/qr_puddle-mirror.png" alt="QR for WhatsApp enquiry: Puddle Mirror" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+        <article class="bg-stone-900 overflow-hidden border border-stone-800 group p-0"><picture>
+  <source srcset="assets/images/clean_c1_6.jpg.webp" type="image/webp">
+  <img src="assets/images/clean_c1_6.jpg.png" alt="Solid teak staircase treads" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+</picture>
+          <div class="p-6">
+            <h3 class="text-xl mb-2">Teak Staircase Steps</h3>
+            <p class="text-stone-400 text-sm mb-3">Precision-prefabbed treads that deliver a seamless, durable, and high-luxe staircase finish.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.25em] gold-text">Builder’s Choice</span>
+              <img src="assets/images/qr_stair-steps.png" alt="QR for WhatsApp enquiry: Stair Steps" loading="lazy" decoding="async" class="w-16 h-16 object-contain"/>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="architectural" class="py-20 bg-black px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl gold-text mb-4 uppercase tracking-tight">Architectural Solutions</h2>
+        <p class="text-stone-300 mb-6">From fluted panels to precision stair treads, we deliver premium, ready-to-install teak elements for designers and boutique builders.</p>
+        <ul class="space-y-4 text-stone-400">
+          <li><strong class="text-white">TV & Bed Backdrops:</strong> modular teak slats with clean concealed joints.</li>
+          <li><strong class="text-white">Staircase Systems:</strong> seasoned teak treads and handrails for seamless installs.</li>
+          <li><strong class="text-white">Room Dividers:</strong> free-standing teak jali that needs zero wall mounting.</li>
+          <li><strong class="text-white">Skirting & Trim:</strong> 4–6 inch solid teak skirting for luxury apartments.</li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <picture>
+  <source srcset="assets/images/collage1.webp" type="image/webp">
+  <img src="assets/images/collage1.png" alt="Studio collage 1" class="rounded" loading="lazy" decoding="async">
+</picture>
+        <picture>
+  <source srcset="assets/images/collage2.webp" type="image/webp">
+  <img src="assets/images/collage2.png" alt="Studio collage 2" class="rounded" loading="lazy" decoding="async">
+</picture>
+        <picture>
+  <source srcset="assets/images/collage3.webp" type="image/webp">
+  <img src="assets/images/collage3.png" alt="Studio collage 3" class="rounded" loading="lazy" decoding="async">
+</picture>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="py-20 bg-stone-50 text-stone-900 px-6">
+    <div class="max-w-7xl mx_auto">
+      <h2 class="text-4xl mb-10 uppercase tracking-tight">The Teak Journey</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div><h4 class="font-bold uppercase tracking-widest mb-2">01. Source</h4><p class="text-stone-600 text-sm">Directly from Vijayawada craftsmen with decades of experience.</p></div>
+        <div><h4 class="font-bold uppercase tracking-widest mb-2">02. Seasoning</h4><p class="text-stone-600 text-sm">We work with properly seasoned wood (~12% moisture) ideal for Chennai humidity.</p></div>
+        <div><h4 class="font-bold uppercase tracking-widest mb-2">03. Craft</h4><p class="text-stone-600 text-sm">Handcrafted by real carpenters—never factory panel furniture.</p></div>
+        <div><h4 class="font-bold uppercase tracking-widest mb-2">04. Finish</h4><p class="text-stone-600 text-sm">Natural, minimal varnish to celebrate the grain—not hide it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-stone-900 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl mb-3">Expert Consultation</h2>
+      <p class="text-stone-300 mb-8">Book a studio visit or request a home consultation. Share your space, get a curated plan, and a clear quote.</p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center mb-10">
+        <a id="contactWA" class="bg-amber-600 hover:bg-amber-500 text-black font-semibold px-8 py-3 rounded" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a href="mailto:sthiyaraman1989@gmail.com" class="border border-stone-300 text-white px-8 py-3 rounded hover:bg-white hover:text-black">Email Us</a>
+      </div>
+      <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="grid grid-cols-1 md:grid-cols-2 gap-4 text-left max-w-3xl mx-auto">
+        <input type="hidden" name="form-name" value="contact">
+        <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
+        <div class="col-span-1">
+          <label class="block text-sm mb-1">Name</label>
+          <input class="w-full bg-black/40 border border-stone-700 rounded px-3 py-2" type="text" name="name" id="name" required>
+        </div>
+        <div class="col-span-1">
+          <label class="block text-sm mb-1">Email</label>
+          <input class="w-full bg-black/40 border border-stone-700 rounded px-3 py-2" type="email" name="email" id="email" required>
+        </div>
+        <div class="col-span-1">
+          <label class="block text_sm mb-1">Phone/WhatsApp</label>
+          <input class="w-full bg-black/40 border border-stone-700 rounded px-3 py-2" type="tel" name="phone" id="phone" required>
+        </div>
+        <div class="col-span-1 md:col-span-2">
+          <label class="block text-sm mb-1">Message</label>
+          <textarea class="w-full bg-black/40 border border-stone-700 rounded px-3 py-2" name="message" id="message" rows="4" placeholder="Tell us which piece you’re interested in…"></textarea>
+        </div>
+        <div class="col-span-1 md:col-span-2 flex items-center gap-3">
+          <button class="bg-amber-600 hover:bg-amber-500 text-black font-semibold px-8 py-3 rounded" type="submit">Send</button>
+          <a id="waFromForm" class="border border-stone-300 text-white px-8 py-3 rounded hover:bg-white hover:text-black" target="_blank" rel="noopener">Send via WhatsApp</a>
+          <span class="text-xs text-stone-400">No email app needed — this form submits securely via Netlify.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="py-10 px-6 text-center border-t border-stone-900 bg-black">
+    <p class="text-xs uppercase tracking-[0.25em] text-stone-500">© <span id="year"></span> Woodcraft Design Studio • 300 sqft of Pure Craftsmanship</p>
+  </footer>
+
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>
